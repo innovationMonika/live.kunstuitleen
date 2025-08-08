@@ -1,0 +1,400 @@
+{
+    "key": "group_55277c1d74c38",
+    "title": "Pagina informatie",
+    "fields": [
+        {
+            "key": "field_55277c27984ab",
+            "label": "Inhoud",
+            "name": "page_repeat_blocks",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "min": 0,
+            "max": 0,
+            "layout": "row",
+            "button_label": "Nieuw blok",
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_55277c7c984ac",
+                    "label": "Titel",
+                    "name": "page_block_title",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "readonly": 0,
+                    "disabled": 0
+                },
+                {
+                    "key": "field_55277c8d984ad",
+                    "label": "Achtergrond kleur",
+                    "name": "page_block_bg",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "white": "Wit",
+                        "grey": "Grijs"
+                    },
+                    "default_value": {
+                        "": ""
+                    },
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "disabled": 0,
+                    "readonly": 0,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_55277cb9984ae",
+                    "label": "Aantal kolommen",
+                    "name": "page_block_columns",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "one": "1",
+                        "two": "2"
+                    },
+                    "default_value": {
+                        "": ""
+                    },
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "disabled": 0,
+                    "readonly": 0,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_55277fdd71f97",
+                    "label": "Afbeelding ipv inhoud?",
+                    "name": "page_block_has_image",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "one"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "no": "Nee",
+                        "yes": "Ja, i.p.v. inhoud"
+                    },
+                    "default_value": {
+                        "": ""
+                    },
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "disabled": 0,
+                    "readonly": 0,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_55277ded83f15",
+                    "label": "Kolom afbeelding?",
+                    "name": "page_block_column_has_img",
+                    "type": "select",
+                    "instructions": "Is één van de kolommen een afbeelding?",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "two"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "no": "Geen (beide kolommen tekst)",
+                        "left": "Ja, linkerkolom",
+                        "right": "Ja, rechterkolom"
+                    },
+                    "default_value": {
+                        "": ""
+                    },
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "disabled": 0,
+                    "readonly": 0,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_55277f7671f95",
+                    "label": "Afbeelding",
+                    "name": "page_block_image",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "one"
+                            },
+                            {
+                                "field": "field_55277fdd71f97",
+                                "operator": "==",
+                                "value": "yes"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": ""
+                },
+                {
+                    "key": "field_55277ef083f1c",
+                    "label": "Afbeelding",
+                    "name": "page_block_column_image",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277ded83f15",
+                                "operator": "==",
+                                "value": "left"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": ""
+                },
+                {
+                    "key": "field_55277d19984af",
+                    "label": "Inhoud",
+                    "name": "page_block_content",
+                    "type": "wysiwyg",
+                    "instructions": "Indien 2 kolommen, is dit de linkerkolom",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "one"
+                            },
+                            {
+                                "field": "field_55277fdd71f97",
+                                "operator": "==",
+                                "value": "no"
+                            }
+                        ],
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "two"
+                            },
+                            {
+                                "field": "field_55277ded83f15",
+                                "operator": "!=",
+                                "value": "left"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "delay": 0
+                },
+                {
+                    "key": "field_55277d46984b0",
+                    "label": "Inhoud 2e kolom",
+                    "name": "page_block_column_second",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "two"
+                            },
+                            {
+                                "field": "field_55277ded83f15",
+                                "operator": "==",
+                                "value": "no"
+                            }
+                        ],
+                        [
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "two"
+                            },
+                            {
+                                "field": "field_55277ded83f15",
+                                "operator": "==",
+                                "value": "left"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "delay": 0
+                },
+                {
+                    "key": "field_5527812504699",
+                    "label": "Afbeelding rechterkolom",
+                    "name": "page_block_column_image_second",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_55277ded83f15",
+                                "operator": "==",
+                                "value": "right"
+                            },
+                            {
+                                "field": "field_55277cb9984ae",
+                                "operator": "==",
+                                "value": "two"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": ""
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "default"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates\/page-overons.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1623058742
+}

@@ -1,0 +1,70 @@
+{
+    "key": "group_597b42a4b9d5f",
+    "title": "Voorselectie: Collectie",
+    "fields": [
+        {
+            "key": "field_597b42c373203",
+            "label": "Voorselectie klant: ( POST ) ID",
+            "name": "preselect_art_customer",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_597f4d95430eb",
+            "label": "Voorselectie: Al gekozen?",
+            "name": "preselect_art_already_chosen",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "true": "Ja",
+                "false": "Nee"
+            },
+            "default_value": [
+                "false"
+            ],
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "preselect_collection"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1623058687
+}

@@ -1,0 +1,89 @@
+{
+    "key": "group_5c0fd32217a96",
+    "title": "Thema optie: Collectie",
+    "fields": [
+        {
+            "key": "field_5c0fd34281a88",
+            "label": "Afbeeldingen tussen collectie",
+            "name": "collectie_art_ads",
+            "type": "gallery",
+            "instructions": "Er komt een afbeelding na elk 12e kunstwerk.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "min": "",
+            "max": "",
+            "insert": "append",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_60d9bed387ce9",
+            "label": "Werk: Favorieten - oproep tot actie - label",
+            "name": "collectie_favorite_cta_label_werk",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_60d9beff87cea",
+            "label": "Thuis: Favorieten - oproep tot actie - label",
+            "name": "collectie_favorite_cta_label_thuis",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-options-collectie"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1624882975
+}

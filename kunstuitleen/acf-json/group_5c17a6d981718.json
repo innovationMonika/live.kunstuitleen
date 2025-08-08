@@ -1,0 +1,64 @@
+{
+    "key": "group_5c17a6d981718",
+    "title": "Thema opties: Kadobon",
+    "fields": [
+        {
+            "key": "field_5c17a7a41c7f0",
+            "label": "Bonnummer: Prefix",
+            "name": "kadobon_bonnummer_prefix",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": 3
+        },
+        {
+            "key": "field_5c17a7cc1c7f2",
+            "label": "Bonnummer: Laatst gebruikte nummer",
+            "name": "kadobon_bonnummer_nummer",
+            "type": "number",
+            "instructions": "Bonnummer wordt automatisch gegenereerd op basis van dit nummer + 1.<br\/>\r\nWordt gecombineerd met het veld: Prefix.",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "min": "",
+            "max": "",
+            "step": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-options-kadobon"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1623058680
+}

@@ -1,0 +1,60 @@
+{
+    "key": "group_597aebf0edb76",
+    "title": "Voorselectie: Klant",
+    "fields": [
+        {
+            "key": "field_597aec42f57f4",
+            "label": "Einddatum voorselectie",
+            "name": "preselect_client_enddate",
+            "type": "date_picker",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "display_format": "d\/m\/Y",
+            "return_format": "Ymd",
+            "first_day": 1
+        },
+        {
+            "key": "field_597aecf1f57f5",
+            "label": "Inleiding",
+            "name": "preselect_client_intro",
+            "type": "wysiwyg",
+            "instructions": "Optioneel, dit is een aanvulling op de standaard tekst ( Pagina's -> Pagina: <a href=\"\/wp-admin\/post.php?post=285780&action=edit\" target=\"_blank\">Voorselectie<\/a> ). Schrijf hier bijvoorbeeld hoeveel kunstwerken medewerkers van deze klant mogen selecteren per ruimte.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 1,
+            "delay": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "preselect_customer"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1623058688
+}
